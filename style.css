@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    background: #111827;
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.container {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+}
+
+button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+li {
+    margin-top: 10px;
+    background: #374151;
+    padding: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
